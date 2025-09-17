@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Tabla de Contactos</title>
+  <script src="index.js"></script>
+</head>
+<body>
+
+  <h1>Contactos</h1>
+<input id="busqueda" type="text" placeholder="Busque por nombre o apellido">
+<button onclick="buscar()">Buscar</button><br>
+  <table border="1">
+    <thead>
+      <tr>
+        <th>id</th>
+        <th>nombre</th>
+        <th>apellido</th>
+        <th>telefono</th>
+        <th>email</th>
+        <th>domicilio</th>
+        <th>acciones</th>
+      </tr>
+    </thead>
+    <tbody id="tabla"></tbody>
+  </table>
+  <a href="formulario.html">
+      <button type="button">Crear contacto</button>
+  </a>
+  
+
+</body>
+</html>
