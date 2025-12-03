@@ -1,0 +1,102 @@
+/* ====================== */
+/* ESTILOS GENERALES */
+/* ====================== */
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7fa;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* ====================== */
+/* BOTONES E INPUTS */
+/* ====================== */
+
+input, button {
+  padding: 10px;
+  font-size: 15px;
+}
+
+button {
+  background: #0066cc;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.2s;
+  margin: 5px;
+}
+
+button:hover {
+  background: #004c99;
+}
+
+a button {
+  background: #28a745;
+}
+
+a button:hover {
+  background: #1f7e34;
+}
+
+/* ====================== */
+/* TABLA */
+/* ====================== */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-top: 20px;
+}
+
+th {
+  background: #0066cc;
+  color: white;
+  padding: 12px;
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  text-align: center;
+}
+
+tr:hover {
+  background: #eaf3ff;
+}
+
+/* ====================== */
+/* FORMULARIO */
+/* ====================== */
+
+form {
+  background: white;
+  padding: 25px;
+  width: 360px;
+  margin: auto;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+label {
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
